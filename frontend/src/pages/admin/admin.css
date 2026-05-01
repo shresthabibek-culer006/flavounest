@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
+
+.admin-app {
+  --bg: #fdf0d5;
+  --surface: #ffffff;
+  --primary: #c23b22;
+  --primary-hover: #a53019;
+  --text: #1a1a1a;
+  --border: #f0e0bc;
+  --green: #3d6b4f;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-family: 'Nunito', sans-serif;
+  text-align: left;
+}
+
+.admin-app * {
+  box-sizing: border-box;
+}
+
+.admin-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  background: #181818;
+  color: #dfdfdf;
+  border-right: 1px solid #292929;
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-logo {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.admin-logo span {
+  color: var(--primary);
+}
+
+.admin-nav {
+  margin-top: 24px;
+  display: grid;
+  gap: 8px;
+}
+
+.admin-nav-link {
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #cbcbcb;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.admin-nav-link:hover {
+  transform: translateX(4px);
+  background: rgba(194, 59, 34, 0.2);
+  color: #fff;
+}
+
+.admin-nav-link.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.admin-main {
+  padding: 22px;
+  text-align: left;
+}
+
+.admin-main h1,
+.admin-main h2,
+.admin-main h3 {
+  color: var(--text);
+}
+
+.admin-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.admin-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-grid-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.admin-grid-2 {
+  grid-template-columns: 1.3fr 0.7fr;
+}
+
+.admin-h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.admin-h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.admin-btn {
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.admin-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.admin-input,
+.admin-select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px 12px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-input:focus,
+.admin-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(194, 59, 34, 0.15);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  font-size: 14px;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.admin-table tbody tr {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+  background: #fff7e7;
+  transform: scale(1.003);
+}
+
+.admin-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-badge.green {
+  color: var(--green);
+  background: rgba(61, 107, 79, 0.14);
+}
+
+.admin-badge.red {
+  color: var(--primary);
+  background: rgba(194, 59, 34, 0.14);
+}
+
+.admin-link {
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.admin-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1140px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+  .admin-grid-5,
+  .admin-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}

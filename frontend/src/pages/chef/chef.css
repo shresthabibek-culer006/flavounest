@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
+
+.chef-app {
+  --bg: #fdf0d5;
+  --surface: #ffffff;
+  --primary: #c23b22;
+  --primary-hover: #a53019;
+  --text: #1a1a1a;
+  --border: #f0e0bc;
+  --green: #3d6b4f;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+  text-align: left;
+}
+
+.chef-app * {
+  box-sizing: border-box;
+}
+
+.chef-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.chef-sidebar {
+  background: #181818;
+  color: #e8e8e8;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #2b2b2b;
+}
+
+.chef-sidebar .chef-card {
+  color: var(--text);
+}
+
+.chef-main {
+  text-align: left;
+}
+
+.chef-main h1,
+.chef-main h2,
+.chef-main h3 {
+  color: var(--text);
+}
+
+.chef-logo {
+  font-family: 'Fraunces', serif;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.chef-logo .nest {
+  color: var(--primary);
+}
+
+.chef-nav {
+  margin-top: 26px;
+  display: grid;
+  gap: 8px;
+}
+
+.chef-nav-link {
+  text-decoration: none;
+  color: #c9c9c9;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 10px 12px;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.chef-nav-link:hover {
+  transform: translateX(4px);
+  background: rgba(194, 59, 34, 0.2);
+  color: #fff;
+}
+
+.chef-nav-link.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.chef-main {
+  padding: 22px;
+}
+
+.chef-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chef-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.chef-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.chef-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.chef-grid-2 {
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+.chef-heading-xl {
+  font-family: 'Fraunces', serif;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.chef-heading-lg {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.chef-heading-md {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 24px;
+  margin: 0;
+}
+
+.chef-btn {
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  padding: 11px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.chef-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.chef-btn-outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.chef-btn-outline:hover {
+  color: #fff;
+}
+
+.chef-input,
+.chef-select,
+.chef-textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  padding: 10px 12px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chef-input:focus,
+.chef-select:focus,
+.chef-textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(194, 59, 34, 0.15);
+}
+
+.chef-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.chef-table th,
+.chef-table td {
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  text-align: left;
+  padding: 12px 10px;
+}
+
+.chef-table tbody tr {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.chef-table tbody tr:hover {
+  background: #fff7e7;
+  transform: scale(1.003);
+}
+
+.chef-badge {
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.chef-badge.green {
+  background: rgba(61, 107, 79, 0.12);
+  color: var(--green);
+}
+
+.chef-badge.red {
+  background: rgba(194, 59, 34, 0.12);
+  color: var(--primary);
+}
+
+.chef-link-green {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.chef-link-green:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1120px) {
+  .chef-shell {
+    grid-template-columns: 1fr;
+  }
+  .chef-grid-4,
+  .chef-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
